@@ -1,0 +1,5 @@
+id;nom;prenom;type;revenus;age
+1;will;eddy;SALARIE;250000.0;23
+2;jo;fall;PARTICULIER;400000.0;32
+3;ric;waa;SOCIETE;2.0E7;30
+4;willy;jo;SALARIE;30000.0;23
